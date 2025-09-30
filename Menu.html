@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sunday Coffee Menu</title>
+<style>
+body {
+background-color: #996633; /* Brown background */
+color: white;
+font-family: Arial, sans-serif;
+text-align: center;
+}
+h1 {
+margin-top: 20px;
+letter-spacing: 2px;
+font-size: 32px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 10px; /* space between emoji and text */
+}
+h1 span {
+font-size: 32px; /* makes emoji match text size */
+}
+.section-title {
+margin: 30px auto 10px;
+font-size: 22px;
+position: relative;
+display: inline-block;
+}
+.section-title::before,
+.section-title::after {
+content: "";
+display: block;
+height: 2px;
+background: white;
+width: 100px;
+position: absolute;
+top: 50%;
+}
+.section-title::before {
+right: 100%;
+margin-right: 15px;
+}
+.section-title::after {
+left: 100%;
+margin-left: 15px;
+}
+table {
+margin: 10px auto 30px;
+border-collapse: collapse;
+width: 60%;
+}
+td {
+padding: 8px 15px;
+border: none;  /* removes table outlines */
+text-align: left;
+}
+td:last-child {
+text-align: right;
+}
+</style>
+</head>
+<body>
+<h1><span>🍵</span> SUNDAY COFFEE🥐</h1>
+<h2 class="section-title">Iced</h2>
+<table>
+<tr><td>Espresso</td><td>₹399</td></tr>
+<tr><td>Latte</td><td>₹399</td></tr>
+<tr><td>Glace</td><td>₹499</td></tr>
+<tr><td>Cocoa</td><td>₹499</td></tr>
+<tr><td>Mocha</td><td>₹549</td></tr>
+</table>
+<h2 class="section-title">Hot</h2>
+<table>
+<tr><td>Chocolate</td><td>₹299</td></tr>
+<tr><td>Flat White</td><td>₹359</td></tr>
+<tr><td>Cappuccino</td><td>₹399</td></tr>
+<tr><td>Cafe Latte</td><td>₹449</td></tr>
+<tr><td>Milk Tea</td><td>₹299</td></tr>
+</table>
+<h2 class="section-title">Toast</h2>
+<table>
+<tr><td>Cheese Toast</td><td>₹159</td></tr>
+<tr><td>Jam Toast</td><td>₹199</td></tr>
+<tr><td>Avocados</td><td>₹249</td></tr>
+<tr><td>Ham Toast</td><td>₹299</td></tr>
+<tr><td>Strawberry</td><td>₹399</td></tr>
+</table>
+<h2 class="section-title">Dessert</h2>
+<table>
+<tr><td>Cakes</td><td>₹699</td></tr>
+<tr><td>Icecream</td><td>₹549</td></tr>
+<tr><td>Cupcakes</td><td>₹349</td></tr>
+<tr><td>Mochi</td><td>₹449</td></tr>
+<tr><td>Macaron</td><td>₹599</td></tr>
+</table>
+</body>
+</html>
